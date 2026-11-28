@@ -11,10 +11,10 @@
     },
     {
       "name": "Inter",
-      "wins": 9,
+      "wins": 10,
       "draws": 2,
       "losses": 1,
-      "goalsFor": 32,
+      "goalsFor": 36,
       "goalsAgainst": 17,
       "image": "Img/Inter.jpg"
     },
@@ -103,9 +103,9 @@
       "name": "Genoa",
       "wins": 5,
       "draws": 1,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 13,
-      "goalsAgainst": 16,
+      "goalsAgainst": 20,
       "image": "Img/Genoa.jpg"
     },
     {
