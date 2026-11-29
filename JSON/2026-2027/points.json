@@ -4,9 +4,9 @@
       "name": "Juventus",
       "wins": 6,
       "draws": 3,
-      "losses": 3,
+      "losses": 4,
       "goalsFor": 19,
-      "goalsAgainst": 12,
+      "goalsAgainst": 15,
       "image": "Img/Juventus.jpg"
     },
     {
@@ -110,10 +110,10 @@
     },
     {
       "name": "Como",
-      "wins": 8,
+      "wins": 9,
       "draws": 2,
       "losses": 2,
-      "goalsFor": 20,
+      "goalsFor": 23,
       "goalsAgainst": 10,
       "image": "Img/Como.jpg"
     },
