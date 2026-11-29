@@ -30,7 +30,7 @@
     {
       "name": "Napoli",
       "wins": 5,
-      "draws": 3,
+      "draws": 4,
       "losses": 4,
       "goalsFor": 19,
       "goalsAgainst": 14,
@@ -147,7 +147,7 @@
     {
       "name": "Sassuolo",
       "wins": 2,
-      "draws": 2,
+      "draws": 3,
       "losses": 8,
       "goalsFor": 16,
       "goalsAgainst": 31,
