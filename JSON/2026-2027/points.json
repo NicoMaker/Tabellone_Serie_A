@@ -76,17 +76,17 @@
       "name": "Fiorentina",
       "wins": 2,
       "draws": 3,
-      "losses": 7,
+      "losses": 8,
       "goalsFor": 17,
-      "goalsAgainst": 28,
+      "goalsAgainst": 29,
       "image": "Img/Fiorentina.jpg"
     },
     {
       "name": "Udinese",
-      "wins": 1,
+      "wins": 2,
       "draws": 3,
       "losses": 8,
-      "goalsFor": 13,
+      "goalsFor": 14,
       "goalsAgainst": 26,
       "image": "Img/Udinese.jpg"
     },
