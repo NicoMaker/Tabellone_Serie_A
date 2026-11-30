@@ -20,7 +20,7 @@
     },
     {
       "name": "Milan",
-      "wins": 8,
+      "wins": 9,
       "draws": 3,
       "losses": 1,
       "goalsFor": 28,
@@ -121,9 +121,9 @@
       "name": "Cagliari",
       "wins": 5,
       "draws": 1,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 10,
-      "goalsAgainst": 17,
+      "goalsAgainst": 18,
       "image": "Img/Cagliari.jpg"
     },
     {
