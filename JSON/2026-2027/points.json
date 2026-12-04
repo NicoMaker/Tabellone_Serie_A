@@ -20,7 +20,7 @@
     },
     {
       "name": "Milan",
-      "wins": 8,
+      "wins": 9,
       "draws": 3,
       "losses": 1,
       "goalsFor": 28,
@@ -38,11 +38,11 @@
     },
     {
       "name": "Atalanta",
-      "wins": 4,
+      "wins": 5,
       "draws": 3,
       "losses": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 24,
+      "goalsFor": 23,
+      "goalsAgainst": 25,
       "image": "Img/Atalanta.jpg"
     },
     {
@@ -121,9 +121,9 @@
       "name": "Cagliari",
       "wins": 5,
       "draws": 1,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 10,
-      "goalsAgainst": 17,
+      "goalsAgainst": 18,
       "image": "Img/Cagliari.jpg"
     },
     {
@@ -139,9 +139,9 @@
       "name": "Lecce",
       "wins": 3,
       "draws": 1,
-      "losses": 8,
-      "goalsFor": 12,
-      "goalsAgainst": 25,
+      "losses": 9,
+      "goalsFor": 13,
+      "goalsAgainst": 27,
       "image": "Img/Lecce.jpg"
     },
     {
