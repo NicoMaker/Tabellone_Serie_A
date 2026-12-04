@@ -47,10 +47,10 @@
     },
     {
       "name": "Bologna",
-      "wins": 5,
+      "wins": 6,
       "draws": 4,
       "losses": 4,
-      "goalsFor": 17,
+      "goalsFor": 18,
       "goalsAgainst": 15,
       "image": "Img/Bologna.jpg"
     },
@@ -58,9 +58,9 @@
       "name": "Roma",
       "wins": 10,
       "draws": 3,
-      "losses": 0,
+      "losses": 1,
       "goalsFor": 40,
-      "goalsAgainst": 11,
+      "goalsAgainst": 12,
       "image": "Img/Roma.jpg"
     },
     {
