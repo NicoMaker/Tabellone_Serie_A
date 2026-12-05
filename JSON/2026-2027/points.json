@@ -31,9 +31,9 @@
       "name": "Napoli",
       "wins": 5,
       "draws": 4,
-      "losses": 4,
+      "losses": 5,
       "goalsFor": 19,
-      "goalsAgainst": 14,
+      "goalsAgainst": 15,
       "image": "Img/Napoli.jpg"
     },
     {
@@ -137,10 +137,10 @@
     },
     {
       "name": "Lecce",
-      "wins": 3,
+      "wins": 4,
       "draws": 1,
       "losses": 9,
-      "goalsFor": 13,
+      "goalsFor": 14,
       "goalsAgainst": 27,
       "image": "Img/Lecce.jpg"
     },
