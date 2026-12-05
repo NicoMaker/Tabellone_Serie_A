@@ -112,9 +112,9 @@
       "name": "Como",
       "wins": 9,
       "draws": 2,
-      "losses": 2,
+      "losses": 3,
       "goalsFor": 23,
-      "goalsAgainst": 10,
+      "goalsAgainst": 12,
       "image": "Img/Como.jpg"
     },
     {
@@ -173,10 +173,10 @@
     },
     {
       "name": "Monza",
-      "wins": 3,
+      "wins": 4,
       "draws": 1,
       "losses": 9,
-      "goalsFor": 20,
+      "goalsFor": 22,
       "goalsAgainst": 29,
       "image": "Img/Monza.png"
     }
