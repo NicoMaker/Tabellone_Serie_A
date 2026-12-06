@@ -93,19 +93,19 @@
     {
       "name": "Torino",
       "wins": 4,
-      "draws": 2,
+      "draws": 3,
       "losses": 7,
-      "goalsFor": 16,
-      "goalsAgainst": 20,
+      "goalsFor": 18,
+      "goalsAgainst": 22,
       "image": "Img/Torino.jpg"
     },
     {
       "name": "Genoa",
       "wins": 5,
-      "draws": 1,
+      "draws": 2,
       "losses": 7,
-      "goalsFor": 13,
-      "goalsAgainst": 20,
+      "goalsFor": 15,
+      "goalsAgainst": 22,
       "image": "Img/Genoa.jpg"
     },
     {
