@@ -20,10 +20,10 @@
     },
     {
       "name": "Milan",
-      "wins": 9,
+      "wins": 10,
       "draws": 3,
       "losses": 1,
-      "goalsFor": 28,
+      "goalsFor": 29,
       "goalsAgainst": 14,
       "image": "Img/Milan.jpg"
     },
@@ -130,9 +130,9 @@
       "name": "Parma",
       "wins": 2,
       "draws": 2,
-      "losses": 9,
+      "losses": 10,
       "goalsFor": 10,
-      "goalsAgainst": 25,
+      "goalsAgainst": 26,
       "image": "Img/Parma.jpg"
     },
     {
