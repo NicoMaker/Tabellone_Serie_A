@@ -74,11 +74,11 @@
     },
     {
       "name": "Fiorentina",
-      "wins": 2,
+      "wins": 3,
       "draws": 3,
       "losses": 8,
-      "goalsFor": 17,
-      "goalsAgainst": 29,
+      "goalsFor": 20,
+      "goalsAgainst": 30,
       "image": "Img/Fiorentina.jpg"
     },
     {
@@ -121,9 +121,9 @@
       "name": "Cagliari",
       "wins": 5,
       "draws": 1,
-      "losses": 7,
-      "goalsFor": 10,
-      "goalsAgainst": 18,
+      "losses": 8,
+      "goalsFor": 11,
+      "goalsAgainst": 21,
       "image": "Img/Cagliari.jpg"
     },
     {
@@ -148,18 +148,18 @@
       "name": "Sassuolo",
       "wins": 2,
       "draws": 3,
-      "losses": 8,
-      "goalsFor": 16,
-      "goalsAgainst": 31,
+      "losses": 9,
+      "goalsFor": 17,
+      "goalsAgainst": 33,
       "image": "Img/Sassuolo.jpg"
     },
     {
       "name": "Venezia",
-      "wins": 2,
+      "wins": 3,
       "draws": 1,
       "losses": 10,
-      "goalsFor": 8,
-      "goalsAgainst": 25,
+      "goalsFor": 10,
+      "goalsAgainst": 26,
       "image": "Img/Venezia.jpeg"
     },
     {
