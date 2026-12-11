@@ -85,9 +85,9 @@
       "name": "Udinese",
       "wins": 2,
       "draws": 3,
-      "losses": 9,
-      "goalsFor": 14,
-      "goalsAgainst": 30,
+      "losses": 10,
+      "goalsFor": 16,
+      "goalsAgainst": 33,
       "image": "Img/Udinese.jpg"
     },
     {
@@ -164,11 +164,11 @@
     },
     {
       "name": "Frosinone",
-      "wins": 7,
+      "wins": 8,
       "draws": 3,
       "losses": 4,
-      "goalsFor": 32,
-      "goalsAgainst": 24,
+      "goalsFor": 35,
+      "goalsAgainst": 26,
       "image": "Img/Frosinone.webp"
     },
     {
