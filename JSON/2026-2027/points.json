@@ -49,9 +49,9 @@
       "name": "Bologna",
       "wins": 6,
       "draws": 4,
-      "losses": 4,
-      "goalsFor": 18,
-      "goalsAgainst": 15,
+      "losses": 5,
+      "goalsFor": 19,
+      "goalsAgainst": 17,
       "image": "Img/Bologna.jpg"
     },
     {
@@ -110,11 +110,11 @@
     },
     {
       "name": "Como",
-      "wins": 9,
+      "wins": 10,
       "draws": 2,
       "losses": 3,
-      "goalsFor": 23,
-      "goalsAgainst": 12,
+      "goalsFor": 25,
+      "goalsAgainst": 13,
       "image": "Img/Como.jpg"
     },
     {
