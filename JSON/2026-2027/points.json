@@ -139,17 +139,17 @@
       "name": "Lecce",
       "wins": 4,
       "draws": 1,
-      "losses": 9,
+      "losses": 10,
       "goalsFor": 14,
-      "goalsAgainst": 27,
+      "goalsAgainst": 28,
       "image": "Img/Lecce.jpg"
     },
     {
       "name": "Sassuolo",
-      "wins": 2,
+      "wins": 3,
       "draws": 3,
       "losses": 9,
-      "goalsFor": 17,
+      "goalsFor": 18,
       "goalsAgainst": 33,
       "image": "Img/Sassuolo.jpg"
     },
