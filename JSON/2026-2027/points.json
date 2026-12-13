@@ -58,18 +58,18 @@
       "name": "Roma",
       "wins": 10,
       "draws": 3,
-      "losses": 1,
-      "goalsFor": 40,
-      "goalsAgainst": 12,
+      "losses": 2,
+      "goalsFor": 41,
+      "goalsAgainst": 14,
       "image": "Img/Roma.jpg"
     },
     {
       "name": "Lazio",
-      "wins": 11,
+      "wins": 12,
       "draws": 3,
       "losses": 0,
-      "goalsFor": 32,
-      "goalsAgainst": 12,
+      "goalsFor": 34,
+      "goalsAgainst": 13,
       "image": "Img/Lazio.jpg"
     },
     {
