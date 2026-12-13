@@ -21,19 +21,19 @@
     {
       "name": "Milan",
       "wins": 10,
-      "draws": 3,
+      "draws": 4,
       "losses": 1,
-      "goalsFor": 29,
-      "goalsAgainst": 14,
+      "goalsFor": 30,
+      "goalsAgainst": 15,
       "image": "Img/Milan.jpg"
     },
     {
       "name": "Napoli",
       "wins": 5,
-      "draws": 4,
+      "draws": 5,
       "losses": 5,
-      "goalsFor": 19,
-      "goalsAgainst": 15,
+      "goalsFor": 20,
+      "goalsAgainst": 16,
       "image": "Img/Napoli.jpg"
     },
     {
