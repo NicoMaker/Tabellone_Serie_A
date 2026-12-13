@@ -76,9 +76,9 @@
       "name": "Fiorentina",
       "wins": 3,
       "draws": 3,
-      "losses": 8,
+      "losses": 9,
       "goalsFor": 20,
-      "goalsAgainst": 30,
+      "goalsAgainst": 31,
       "image": "Img/Fiorentina.jpg"
     },
     {
@@ -128,10 +128,10 @@
     },
     {
       "name": "Parma",
-      "wins": 2,
+      "wins": 3,
       "draws": 2,
       "losses": 10,
-      "goalsFor": 10,
+      "goalsFor": 11,
       "goalsAgainst": 26,
       "image": "Img/Parma.jpg"
     },
