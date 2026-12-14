@@ -38,10 +38,10 @@
     },
     {
       "name": "Atalanta",
-      "wins": 5,
+      "wins": 6,
       "draws": 4,
       "losses": 5,
-      "goalsFor": 25,
+      "goalsFor": 28,
       "goalsAgainst": 27,
       "image": "Img/Atalanta.jpg"
     },
@@ -103,9 +103,9 @@
       "name": "Genoa",
       "wins": 5,
       "draws": 2,
-      "losses": 7,
+      "losses": 8,
       "goalsFor": 15,
-      "goalsAgainst": 22,
+      "goalsAgainst": 25,
       "image": "Img/Genoa.jpg"
     },
     {
