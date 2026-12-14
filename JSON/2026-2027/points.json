@@ -4,9 +4,9 @@
       "name": "Juventus",
       "wins": 7,
       "draws": 3,
-      "losses": 4,
-      "goalsFor": 23,
-      "goalsAgainst": 15,
+      "losses": 5,
+      "goalsFor": 24,
+      "goalsAgainst": 17,
       "image": "Img/Juventus.jpg"
     },
     {
@@ -173,11 +173,11 @@
     },
     {
       "name": "Monza",
-      "wins": 4,
+      "wins": 5,
       "draws": 1,
       "losses": 9,
-      "goalsFor": 22,
-      "goalsAgainst": 29,
+      "goalsFor": 24,
+      "goalsAgainst": 30,
       "image": "Img/Monza.png"
     }
   ]
