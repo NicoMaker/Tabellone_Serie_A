@@ -11,11 +11,11 @@
     },
     {
       "name": "Inter",
-      "wins": 10,
+      "wins": 11,
       "draws": 4,
       "losses": 1,
-      "goalsFor": 43,
-      "goalsAgainst": 24,
+      "goalsFor": 48,
+      "goalsAgainst": 25,
       "image": "Img/Inter.jpg"
     },
     {
@@ -139,9 +139,9 @@
       "name": "Lecce",
       "wins": 4,
       "draws": 1,
-      "losses": 10,
-      "goalsFor": 14,
-      "goalsAgainst": 28,
+      "losses": 11,
+      "goalsFor": 15,
+      "goalsAgainst": 33,
       "image": "Img/Lecce.jpg"
     },
     {
