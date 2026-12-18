@@ -65,11 +65,11 @@
     },
     {
       "name": "Lazio",
-      "wins": 12,
+      "wins": 13,
       "draws": 3,
       "losses": 0,
-      "goalsFor": 34,
-      "goalsAgainst": 13,
+      "goalsFor": 40,
+      "goalsAgainst": 15,
       "image": "Img/Lazio.jpg"
     },
     {
@@ -166,9 +166,9 @@
       "name": "Frosinone",
       "wins": 8,
       "draws": 3,
-      "losses": 4,
-      "goalsFor": 35,
-      "goalsAgainst": 26,
+      "losses": 5,
+      "goalsFor": 37,
+      "goalsAgainst": 32,
       "image": "Img/Frosinone.webp"
     },
     {
