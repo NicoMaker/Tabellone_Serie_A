@@ -21,10 +21,10 @@
     {
       "name": "Milan",
       "wins": 10,
-      "draws": 4,
+      "draws": 5,
       "losses": 1,
-      "goalsFor": 30,
-      "goalsAgainst": 15,
+      "goalsFor": 31,
+      "goalsAgainst": 16,
       "image": "Img/Milan.jpg"
     },
     {
@@ -111,10 +111,10 @@
     {
       "name": "Como",
       "wins": 10,
-      "draws": 2,
+      "draws": 3,
       "losses": 3,
-      "goalsFor": 25,
-      "goalsAgainst": 13,
+      "goalsFor": 26,
+      "goalsAgainst": 14,
       "image": "Img/Como.jpg"
     },
     {
