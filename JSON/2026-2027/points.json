@@ -2,10 +2,10 @@
   "teams": [
     {
       "name": "Juventus",
-      "wins": 7,
+      "wins": 8,
       "draws": 3,
       "losses": 5,
-      "goalsFor": 24,
+      "goalsFor": 27,
       "goalsAgainst": 17,
       "image": "Img/Juventus.jpg"
     },
@@ -58,9 +58,9 @@
       "name": "Roma",
       "wins": 10,
       "draws": 3,
-      "losses": 2,
+      "losses": 3,
       "goalsFor": 41,
-      "goalsAgainst": 14,
+      "goalsAgainst": 17,
       "image": "Img/Roma.jpg"
     },
     {
