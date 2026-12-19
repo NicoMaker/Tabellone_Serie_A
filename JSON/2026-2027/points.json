@@ -130,9 +130,9 @@
       "name": "Parma",
       "wins": 3,
       "draws": 2,
-      "losses": 10,
-      "goalsFor": 11,
-      "goalsAgainst": 26,
+      "losses": 11,
+      "goalsFor": 12,
+      "goalsAgainst": 30,
       "image": "Img/Parma.jpg"
     },
     {
@@ -146,11 +146,11 @@
     },
     {
       "name": "Sassuolo",
-      "wins": 3,
+      "wins": 4,
       "draws": 3,
       "losses": 9,
-      "goalsFor": 18,
-      "goalsAgainst": 33,
+      "goalsFor": 22,
+      "goalsAgainst": 34,
       "image": "Img/Sassuolo.jpg"
     },
     {
