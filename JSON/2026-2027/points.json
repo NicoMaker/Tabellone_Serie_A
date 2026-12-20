@@ -92,10 +92,10 @@
     },
     {
       "name": "Torino",
-      "wins": 4,
+      "wins": 5,
       "draws": 4,
       "losses": 7,
-      "goalsFor": 21,
+      "goalsFor": 22,
       "goalsAgainst": 25,
       "image": "Img/Torino.jpg"
     },
@@ -121,9 +121,9 @@
       "name": "Cagliari",
       "wins": 5,
       "draws": 2,
-      "losses": 8,
+      "losses": 9,
       "goalsFor": 11,
-      "goalsAgainst": 21,
+      "goalsAgainst": 22,
       "image": "Img/Cagliari.jpg"
     },
     {
@@ -157,9 +157,9 @@
       "name": "Venezia",
       "wins": 3,
       "draws": 2,
-      "losses": 10,
-      "goalsFor": 10,
-      "goalsAgainst": 26,
+      "losses": 11,
+      "goalsFor": 11,
+      "goalsAgainst": 28,
       "image": "Img/Venezia.jpeg"
     },
     {
@@ -173,11 +173,11 @@
     },
     {
       "name": "Monza",
-      "wins": 5,
+      "wins": 6,
       "draws": 1,
       "losses": 9,
-      "goalsFor": 24,
-      "goalsAgainst": 30,
+      "goalsFor": 26,
+      "goalsAgainst": 31,
       "image": "Img/Monza.png"
     }
   ]
