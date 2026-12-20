@@ -83,10 +83,10 @@
     },
     {
       "name": "Udinese",
-      "wins": 2,
+      "wins": 3,
       "draws": 3,
       "losses": 10,
-      "goalsFor": 16,
+      "goalsFor": 18,
       "goalsAgainst": 33,
       "image": "Img/Udinese.jpg"
     },
@@ -103,9 +103,9 @@
       "name": "Genoa",
       "wins": 5,
       "draws": 2,
-      "losses": 8,
+      "losses": 9,
       "goalsFor": 15,
-      "goalsAgainst": 25,
+      "goalsAgainst": 27,
       "image": "Img/Genoa.jpg"
     },
     {
