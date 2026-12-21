@@ -1,0 +1,32 @@
+/* Home · griglia stagioni e messaggi */
+
+/* ===================== GRIGLIA STAGIONI ===================== */
+
+.seasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  padding-bottom: 20px;
+}
+
+.loading-message {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.error-message {
+  grid-column: 1 / -1;
+  background-color: var(--bg-card);
+  color: var(--text-secondary);
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 1rem;
+  border: 1px dashed var(--border);
+}

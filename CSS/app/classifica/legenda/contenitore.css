@@ -1,0 +1,11 @@
+/* Contenitore legenda zone */
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: var(--bg-card);
+  border-radius: 10px;
+  padding: 18px;
+  border: 1px solid var(--border);
+}

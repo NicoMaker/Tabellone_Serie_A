@@ -1,0 +1,13 @@
+/* Classifica · sezioni controlli/legenda/tabella */
+
+/* ===================== SEZIONE TABELLA ===================== */
+
+.controls-section,
+.legend-section,
+.table-section {
+  max-width: 1400px;
+  margin: 0 auto 18px;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+}

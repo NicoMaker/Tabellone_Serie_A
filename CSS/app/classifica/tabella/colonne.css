@@ -1,0 +1,49 @@
+/* Larghezze delle colonne */
+
+.pos-col {
+  width: 56px;
+  min-width: 56px;
+  text-align: center;
+}
+
+.team-col {
+  width: auto;
+  min-width: 190px;
+  text-align: left !important;
+  padding-left: 14px !important;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.team-col img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 4px;
+  object-fit: contain;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.matches-col,
+.stat-col {
+  width: 56px;
+  min-width: 56px;
+}
+
+.goal-difference-col {
+  width: 76px;
+  min-width: 76px;
+  font-weight: 800;
+}
+
+/* ===================== COLONNA PTS ===================== */
+.standings-table .pts-col {
+  width: 66px;
+  min-width: 66px;
+  font-weight: 800;
+  color: var(--accent-green) !important;
+}

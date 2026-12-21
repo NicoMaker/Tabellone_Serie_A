@@ -1,0 +1,15 @@
+/* Contenitori dei pulsanti WhatsApp */
+
+.whatsapp-share-section {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.whatsapp-standings-section {
+  padding: 0 0 12px 0;
+  display: flex;
+  justify-content: center;
+}

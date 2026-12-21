@@ -1,0 +1,60 @@
+/* Home · titolo e sottotitolo */
+
+.header-content h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.4rem, 7vw, 4.4rem);
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  animation: slideDown 0.7s ease-out;
+}
+
+.title-text {
+  position: relative;
+}
+
+.brand-logo {
+  height: clamp(30px, 5vw, 44px);
+  width: auto;
+  flex-shrink: 0;
+  background: #ffffff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+}
+
+.header-content p {
+  font-size: clamp(0.78rem, 1.6vw, 0.95rem);
+  color: var(--text-secondary);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 10px;
+  animation: slideDown 0.7s ease-out 0.15s both;
+}
+
+.header-content p .dateline {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  opacity: 0.7;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

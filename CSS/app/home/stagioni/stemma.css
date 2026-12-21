@@ -1,0 +1,43 @@
+/* Home · stemma / logo */
+
+.crest-wrap {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+}
+
+.crest-wrap--champion {
+  border: 2px solid var(--accent-gold);
+  box-shadow:
+    0 0 0 3px rgba(255, 204, 51, 0.16),
+    0 6px 16px rgba(0, 0, 0, 0.22);
+  position: relative;
+}
+
+.crest-wrap--champion::after {
+  content: "🏆";
+  position: absolute;
+  bottom: -6px;
+  right: -6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  border: 2px solid var(--bg-card);
+}
+
+.season-logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}

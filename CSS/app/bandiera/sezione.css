@@ -1,0 +1,10 @@
+/* Bandiera sopra la classifica */
+
+/* Sopra la classifica — stessa larghezza massima delle sezioni sotto */
+.italy-flag-badge--section {
+  max-width: 1400px;
+  height: 8px;
+  margin: 0 auto 16px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}

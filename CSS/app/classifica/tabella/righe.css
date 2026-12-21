@@ -1,0 +1,14 @@
+/* Righe alternate e hover */
+
+/* ===================== HOVER ===================== */
+.standings-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.standings-table tbody tr:nth-child(even) {
+  background: rgba(135, 145, 168, 0.06);
+}
+
+.standings-table tbody tr:hover {
+  background: rgba(33, 226, 138, 0.08);
+}

@@ -1,0 +1,15 @@
+/* WhatsApp su schermi piccoli */
+
+@media (max-width: 768px) {
+  .whatsapp-btn {
+    padding: 13px 20px;
+    font-size: 0.9rem;
+  }
+  .whatsapp-day-btn {
+    font-size: 0.78rem;
+    padding: 6px 12px;
+  }
+  .whatsapp-day-btn span {
+    display: none;
+  }
+}

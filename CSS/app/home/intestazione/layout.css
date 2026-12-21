@@ -1,0 +1,24 @@
+/* Home · layout dell'header */
+
+header {
+  padding: 44px 0 26px;
+  text-align: center;
+  position: relative;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.title-wrap {
+  text-align: center;
+}
+
+.actions-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

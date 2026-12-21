@@ -1,0 +1,32 @@
+/* Home · perforazione e blocco anno */
+
+/* Il taglio: cursore/divisore diagonale che separa lo stemma dalla scheda */
+.ticket-perforation {
+  width: 0;
+  border-left: 1px solid var(--border);
+  flex-shrink: 0;
+  transform: skewX(-8deg);
+}
+
+/* Blocco diagonale con l'anno — la firma grafica della card */
+.ticket-stub {
+  flex-shrink: 0;
+  width: 58px;
+  background: var(--gradient-green);
+  clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 0 16px 10px;
+}
+
+.ticket-stub-year {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-on-accent);
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  white-space: nowrap;
+}

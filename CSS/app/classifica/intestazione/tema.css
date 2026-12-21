@@ -1,0 +1,5 @@
+/* Classifica · posizione del pulsante tema */
+
+.theme-toggle-wrap {
+  flex-shrink: 0;
+}

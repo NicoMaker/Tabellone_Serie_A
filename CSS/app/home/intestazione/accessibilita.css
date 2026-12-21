@@ -1,0 +1,9 @@
+/* Home · outline del focus */
+
+.icon-button:focus-visible,
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent-green);
+  outline-offset: 2px;
+}

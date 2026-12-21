@@ -1,0 +1,28 @@
+/* Home · barra tricolore diagonale */
+
+/* Il "taglio" — barra diagonale, firma grafica della Lega Serie A */
+.tricolore-bar {
+  display: block;
+  height: 8px;
+  width: 210px;
+  margin: 20px auto 0;
+  background: var(--gradient-green);
+  clip-path: polygon(4% 0, 100% 0, 96% 100%, 0 100%);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(33, 226, 138, 0.22);
+}
+
+.tricolore-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+  transform: translateX(-100%);
+  animation: cut-shimmer 3.2s ease-in-out infinite;
+}

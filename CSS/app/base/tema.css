@@ -1,0 +1,57 @@
+/* Variabili del tema dark/light */
+
+:root {
+  /* --- Tema scuro (default) --- */
+  --bg-primary: #060a13;
+  --bg-secondary: #0c1220;
+  --bg-card: #111827;
+  --bg-card-alt: #171f30;
+
+  --text-primary: #f2f5fa;
+  --text-secondary: #8791a8;
+  --text-champion: #ffcc33;
+
+  --border: rgba(255, 255, 255, 0.09);
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+
+  --ink-on-accent: #06150e;
+
+  --accent-green: #21e28a;
+  --accent-green-deep: #0fae63;
+  --accent-red: #ff4757;
+  --accent-gold: #ffcc33;
+
+  --gradient-green: linear-gradient(115deg, #21e28a 0%, #0fae63 100%);
+
+  --grid-opacity: 0.05;
+  --cut: polygon(0 0, 100% 0, 100% 100%, 4% 100%);
+
+  --font-display: "Rajdhani", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+:root.light {
+  /* --- Tema chiaro --- */
+  --bg-primary: #eef1f6;
+  --bg-secondary: #e1e7ef;
+  --bg-card: #ffffff;
+  --bg-card-alt: #eef1f6;
+
+  --text-primary: #0a1020;
+  --text-secondary: #5b6478;
+  --text-champion: #a3760a;
+
+  --border: rgba(10, 16, 32, 0.12);
+  --shadow: 0 16px 34px rgba(10, 20, 40, 0.12);
+
+  --ink-on-accent: #ffffff;
+
+  --accent-green: #0fae63;
+  --accent-green-deep: #0b7d48;
+  --accent-red: #d6293b;
+  --accent-gold: #a3760a;
+
+  --gradient-green: linear-gradient(115deg, #16c273 0%, #0b7d48 100%);
+
+  --grid-opacity: 0.05;
+}

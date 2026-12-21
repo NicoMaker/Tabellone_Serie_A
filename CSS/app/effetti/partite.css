@@ -1,0 +1,40 @@
+/* Giornate e partite */
+
+/* giornate e partite */
+.day-card {
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+.day-header {
+  cursor: pointer;
+}
+.match-card {
+  border-top: 0;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s var(--ease);
+}
+.match-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--gradient-green);
+}
+.match-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow), var(--glow);
+}
+.team-logo,
+.team-logo-small {
+  background: #fff;
+  object-fit: contain;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+.score {
+  font-size: 1.75rem;
+  background: linear-gradient(135deg, var(--bg-card-alt), var(--bg-secondary));
+  border: 1px solid var(--border);
+  text-shadow: 0 0 18px rgba(25, 240, 160, 0.35);
+  font-variant-numeric: tabular-nums;
+}

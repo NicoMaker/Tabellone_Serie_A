@@ -1,0 +1,31 @@
+/* Token moderni (colori, raggio, easing) */
+
+:root {
+  --bg-primary: #050912;
+  --bg-secondary: #0b1424;
+  --bg-card: #0f1a2e;
+  --bg-card-alt: #15233c;
+  --text-secondary: #8c9ab5;
+  --accent-green: #19f0a0;
+  --accent-cyan: #22d3ee;
+  --border: rgba(148, 190, 255, 0.12);
+  --gradient-green: linear-gradient(115deg, #19f0a0 0%, #22d3ee 100%);
+  --glass: rgba(15, 26, 46, 0.66);
+  --ring: 0 0 0 1px var(--border);
+  --shadow: 0 24px 60px -18px rgba(0, 0, 0, 0.65);
+  --glow: 0 0 40px -8px rgba(25, 240, 160, 0.35);
+  --radius: 16px;
+  --ease: cubic-bezier(0.22, 0.9, 0.3, 1);
+}
+:root.light {
+  --bg-primary: #eef3fa;
+  --bg-secondary: #e3ebf6;
+  --bg-card: #fff;
+  --bg-card-alt: #f1f5fb;
+  --accent-green: #079e66;
+  --accent-cyan: #0891b2;
+  --glass: rgba(255, 255, 255, 0.75);
+  --gradient-green: linear-gradient(115deg, #0bc17f 0%, #0891b2 100%);
+  --shadow: 0 20px 44px -18px rgba(15, 35, 70, 0.22);
+  --glow: 0 0 30px -10px rgba(7, 158, 102, 0.35);
+}

@@ -1,0 +1,48 @@
+/* Home · testo della card */
+
+.season-card-body {
+  min-width: 0;
+  text-align: left;
+}
+
+.season-tag {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-green);
+  margin-bottom: 6px;
+}
+
+.season-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  line-height: 1.05;
+}
+
+.season-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-green);
+}
+
+.season-cta-arrow {
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.season-card:hover .season-cta-arrow {
+  transform: translateX(4px);
+}

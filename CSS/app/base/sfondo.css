@@ -1,0 +1,16 @@
+/* Sfondo a griglia tecnica */
+
+/* --- Sfondo: griglia tecnica sottile, non un blob gradiente --- */
+.bg-animation {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(currentColor 1px, transparent 1px),
+    linear-gradient(90deg, currentColor 1px, transparent 1px);
+  background-size: 42px 42px;
+  color: var(--text-primary);
+  opacity: var(--grid-opacity);
+  mask-image: linear-gradient(to bottom, black 0%, black 25%, transparent 70%);
+}

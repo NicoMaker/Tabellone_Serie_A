@@ -1,0 +1,39 @@
+/* Pulsanti di selezione e ricerca */
+
+.view-selector button.active,
+.filter-btn.active,
+.filter-btn.selected,
+.sort-criteria-btn.active {
+  background: var(--gradient-green);
+  color: var(--ink-on-accent);
+  border-color: transparent;
+  font-weight: 800;
+  box-shadow: var(--glow);
+}
+.view-selector button,
+.filter-btn,
+.sort-criteria-btn {
+  border-radius: 12px;
+  transition: 0.25s var(--ease);
+}
+.view-selector button:hover,
+.filter-btn:hover,
+.sort-criteria-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* input di ricerca */
+.search-input,
+.leaderboard-search {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  color: var(--text-primary);
+  transition: 0.25s var(--ease);
+}
+.search-input:focus,
+.leaderboard-search:focus {
+  border-color: var(--accent-green);
+  box-shadow: 0 0 0 4px rgba(25, 240, 160, 0.16);
+  outline: 0;
+}

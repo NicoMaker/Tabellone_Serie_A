@@ -1,0 +1,20 @@
+/* Bandiera italiana a riga */
+
+.italy-flag-badge {
+  display: block;
+  height: 7px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    #008c45 0%,
+    #008c45 33.333%,
+    #f4f5f0 33.333%,
+    #f4f5f0 66.666%,
+    #cd212a 66.666%,
+    #cd212a 100%
+  );
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+  flex-shrink: 0;
+}
